@@ -1,0 +1,15 @@
+#Output function (print())
+
+FirstName = input("What is your First Name?: ")
+LastName = input("What is your Last Name?: ")
+Age = input("How old are you?: ")
+Status = input("What is your marital status?: ")
+State = input("What is your state of origin?: ")
+Lga = input("What is your Lga of origin?: ")
+
+print(FirstName)
+print (LastName)
+print(Age)
+print(Status)
+print(State)
+print(Lga)
